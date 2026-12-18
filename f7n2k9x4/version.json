@@ -3,8 +3,8 @@
     "versionName":  "3.90.1",
     "apkUrl":  "https://cdn.jsdelivr.net/gh/wen634104281-svg/finance-release@main/f7n2k9x4/apk/tinfeng-finance-3.90.1.apk",
     "size":  24239169,
-    "sha256":  "7c2c7cb197c8a0f9e1705139076b783f85a33d0d65d399ed872194ad788831db",
+    "sha256":  "978eeb71c2be9612041e29bcfc75b97b1908dd65d2f241de3f9c6b46b9f072f6",
     "force":  false,
-    "changelog":  "1. 新增应用内检查更新：设置页「关于 → 检查更新」，启动时也会自动检查\n2. 新增正式签名（此前为调试包，本次需卸载重装一次，之后可覆盖升级）\n3. 修复若干细节",
+    "changelog":  "1. 新增设置页「关于 → 检查更新」，启动自动检查\n2. 与线上版本同签名，3.90.0 可直接覆盖升级、数据不丢\n3. 修复若干细节",
     "releaseDate":  "2026-12-19"
 }
